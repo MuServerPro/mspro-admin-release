@@ -75,5 +75,3 @@ Cada versión va firmada. Si el archivo no es de MSPro o está modificado, el pa
 ---
 
 [muserverpro.com](https://www.muserverpro.com)
-
-En este repositorio están solo las versiones para descargar, no el código fuente.
